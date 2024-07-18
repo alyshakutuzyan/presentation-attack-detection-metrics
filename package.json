@@ -1,0 +1,26 @@
+{
+  "name": "presentation-attack-detection-metrics",
+  "version": "0.1.0",
+  "description": "Compute APCER, BPCER and ACER (ISO/IEC 30107-3 style) for a liveness or anti-spoofing model from labelled scores.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "pad-metrics": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "liveness-detection",
+    "presentation-attack-detection",
+    "apcer",
+    "bpcer",
+    "anti-spoofing",
+    "iso-30107-3",
+    "face-liveness"
+  ],
+  "license": "MIT"
+}
